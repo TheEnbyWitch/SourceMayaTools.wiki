@@ -5,3 +5,5 @@
 3) Select all meshes and joints you want to export and press Save Selected
 ![](https://i.imgur.com/YmdDKjT.png)
 4) Click Export Selected
+
+NOTE: This also works for exporting Physic models
