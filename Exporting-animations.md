@@ -8,7 +8,7 @@
 
 3) Select joints to export and set the frame range
 
-![](https://i.imgur.com/ZEEY1Cs.png)
+![](https://i.imgur.com/ThVbksB.png)
 
 4) Click "Export Selected". If you want to export multiple anims at once, tick "Use current slot for Export Multiple"
 
